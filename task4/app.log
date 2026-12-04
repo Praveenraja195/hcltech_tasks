@@ -1,0 +1,6 @@
+2026-12-02 18:40:10 INFO [Worker-01] Batch job started for dataset_export
+2026-12-02 18:41:02 WARNING [RedisCache] High latency detected: 1200ms on key user_prefs_882
+2026-12-02 18:41:15 ERROR [RedisCache] ConnectionRefusedError: [Errno 111] Connection refused to redis://cache-node:6379
+2026-12-02 18:41:18 CRITICAL [Worker-01] MemoryError: Unable to allocate 2.4 GiB for array with shape (320000, 1024)
+2026-12-02 18:41:19 ERROR [APIGateway] 503 Service Unavailable - upstream worker-01 crashed
+2026-12-02 18:42:00 INFO [HealthCheck] Gateway alive, waiting for worker restart
